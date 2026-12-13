@@ -1,0 +1,59 @@
+{
+ "format": "rasterViewer-traces-1",
+ "note": "browser_visond, mouse 735051: saline, then psilocybin",
+ "traces": [
+  {
+   "name": "sniff",
+   "label": "Sniff signal (au)",
+   "unit": "",
+   "file": "trace_sniff.f32",
+   "n": 8285799,
+   "t0": 32.822659710772,
+   "dt": 0.001,
+   "ylim": [
+    1.2849101119559347,
+    1.8145222332014288
+   ],
+   "show": true,
+   "n_valid": 8285799,
+   "sum": 13961799.259765148,
+   "description": ""
+  },
+  {
+   "name": "running",
+   "label": "Running speed (a.u.)",
+   "unit": "",
+   "file": "trace_running.f32",
+   "n": 832747,
+   "t0": 0.0,
+   "dt": 0.010000000000218279,
+   "ylim": [
+    0.0,
+    14.42708969116211
+   ],
+   "show": true,
+   "n_valid": 832747,
+   "sum": 623736.2248638095,
+   "description": "",
+   "after_sniffs": true
+  },
+  {
+   "name": "pupil",
+   "label": "Pupil radius (a.u.)",
+   "unit": "",
+   "file": "trace_pupil.f32",
+   "n": 249423,
+   "t0": 13.61513,
+   "dt": 0.03333000000020547,
+   "ylim": [
+    23.207386016845703,
+    108.6030502319336
+   ],
+   "show": true,
+   "n_valid": 248623,
+   "sum": 14752552.010854721,
+   "description": "",
+   "after_sniffs": true
+  }
+ ]
+}
