@@ -13,7 +13,7 @@ big for a phone.
 
 From the top: the sniff signal (arbitrary units); the sniffs per second (one mark per inhalation, at its time, in the row
 of its rate, fastest on top); running speed and pupil radius (arbitrary units); the two injections (marks, silent); and
-the units, one row each, grouped by brain area, with a line between areas. Within an area, units that fire alike sit
+the units, one row each, grouped by brain area (areas in Allen atlas order, top to bottom), with a line between areas. Within an area, units that fire alike sit
 together. Each unit's colors run from its own 5th percentile firing rate (lightest) to its 95th (darkest).
 
 ## What you see and hear

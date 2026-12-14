@@ -96,8 +96,8 @@
  ],
  "checksums": {
   "sum_ticks": 10067547002895832,
-  "sum_rows": 67790009335,
-  "sum_rows_x_index_mod_1024": 34675821095553,
+  "sum_rows": 93450188662,
+  "sum_rows_x_index_mod_1024": 47800244377996,
   "first_tick": 984244,
   "last_tick": 249560211
  },
@@ -124,7 +124,7 @@
     },
     {
      "file": "spikes_rows.gz.02",
-     "bytes": 18333901
+     "bytes": 18191640
     }
    ]
   }
