@@ -5,7 +5,7 @@ The mouse gets saline at 1,954 s and psilocybin at 2,771 s. Recorded by Irene Re
 plays a note, and so does every inhalation. It is the ViSoND midimatrix (https://github.com/Smear-Lab/ViSoND) played
 note for note by a SoundFont player.
 
-**Open it:** https://mattsmear.github.io/browser_visond_psilocybin/ in Chrome or Firefox, and press **Play**. The first visit fetches about 183 MB of spikes
+**Open it:** https://mattsmear.github.io/browser_visond_psilocybin/ in Chrome or Firefox, and press **Play**. The first visit fetches about 184 MB of spikes
 and traces, and the first Play the instrument file (148 MB); please wait for each once. It needs a computer: it is too
 big for a phone.
 
@@ -18,14 +18,14 @@ together. Each unit's colors run from its own 5th percentile firing rate (lighte
 
 ## What you see and hear
 
-- The page opens on one area, **RT**, shown and sounding. **Areas** shows or hides any of the 49, turns each
+- The page opens with every area shown and only **RT** sounding. **RT** plays the Harp, with 20 notes. **Areas** shows or hides any of the 49, turns each
   one's sound on or off, and sets its instrument, the octave its notes start from and how many notes its units share
   (up to 36). **Max mean firing rate** leaves out the units above it, from the picture and the sound.
-- Each inhalation plays a tom; the faster the sniffing, the higher the note.
+- Each inhalation plays an 808 bass drum; the faster the sniffing, the higher the note.
 - **Play**, or the space bar: the picture scrolls under a line. **Speed** begins at 1/5 of real time. **Sound
   settings** changes volume, scale, key, the sniffs' instrument and how long the notes ring.
 - Mouse wheel: zoom in time. Drag: move. Point at the picture to read it. Shift + drag chooses a loop, and **Save menu**
-  saves it as video, sound or MIDI. **Help** tells the rest.
+  saves it as video, sound or MIDI (a MIDI file leaves out the bass drums). **Help** tells the rest.
 - The address holds your settings: copy it to send someone the same view.
 
 ## The data
@@ -45,6 +45,8 @@ together. Each unit's colors run from its own 5th percentile firing rate (lighte
 - `soundfont/`: **FluidR3_GM** by Frank Wen, MIT license (`soundfont/FluidR3_GM-copyright.txt`).
   The file is stored in 4 parts because GitHub refuses files over 100 MB. The page joins
   them and checks the length and the SHA-256 (`74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0`) before using it.
+- `data/drum_samples.sf2`: bass drums from the commercial sample pack 808 From Mars. They are bought, and
+  not free to reuse.
 - `vendor/`: the player, copied unchanged from npm: spessasynth_lib and spessasynth_core
   (Apache-2.0), stb-vorbis (Apache-2.0), fflate (MIT). The Save menu writes video with mediabunny (MPL-2.0), unchanged too.
   Versions and checksums: `vendor/SOURCES.txt`.
