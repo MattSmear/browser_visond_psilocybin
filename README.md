@@ -21,11 +21,11 @@ together. Each unit's colors run from its own 5th percentile firing rate (lighte
 - The page opens with every area shown and only **RT** sounding. **RT** plays the Harp, with 20 notes. **Areas** shows or hides any of the 49, turns each
   one's sound on or off, and sets its instrument, the octave its notes start from and how many notes its units share
   (up to 36). **Max mean firing rate** leaves out the units above it, from the picture and the sound.
-- Each inhalation plays a tom; the faster the sniffing, the higher the note.
+- Each inhalation plays the 808 `808_Classic_C2` (the sniffs' Instrument menu has the kit's other 808s); the faster the sniffing, the higher the note.
 - **Play**, or the space bar: the picture scrolls under a line. **Speed** begins at 1/5 of real time. **Sound
   settings** changes volume, scale, key, the sniffs' instrument and how long the notes ring.
 - Mouse wheel: zoom in time. Drag: move. Point at the picture to read it. Shift + drag chooses a loop, and **Save menu**
-  saves it as video, sound or MIDI. **Help** tells the rest.
+  saves it as video, sound or MIDI (a MIDI file leaves out the 808s). **Help** tells the rest.
 - The address holds your settings: copy it to send someone the same view.
 
 ## The data
