@@ -5,7 +5,7 @@ The mouse gets saline at 1,954 s and psilocybin at 2,771 s. Recorded by Irene Re
 plays a note, and so does every inhalation. It is the ViSoND midimatrix (https://github.com/Smear-Lab/ViSoND) played
 note for note by a SoundFont player.
 
-**Open it:** https://mattsmear.github.io/browser_visond_psilocybin/ in Chrome or Firefox, and press **Play**. The first visit fetches about 184 MB of spikes
+**Open it:** https://mattsmear.github.io/browser_visond_psilocybin/ in Chrome or Firefox, and press **Play**. The first visit fetches about 210 MB of spikes
 and traces, and the first Play the instrument file (148 MB); please wait for each once. It needs a computer: it is too
 big for a phone.
 
@@ -45,9 +45,8 @@ together. Each unit's colors run from its own 5th percentile firing rate (lighte
 - `soundfont/`: **FluidR3_GM** by Frank Wen, MIT license (`soundfont/FluidR3_GM-copyright.txt`).
   The file is stored in 4 parts because GitHub refuses files over 100 MB. The page joins
   them and checks the length and the SHA-256 (`74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0`) before using it.
-- `data/drum_samples.sf2`: the 94 one-shot 808s of the Free 808 Producer Kit by TizWildin Entertainment (https://github.com/GareBear99/Free-808-Producer-Kit), the
-  instruments the Sniffs' Instrument menu offers after the General MIDI ones. Its README says they are free to use in
-  commercial and non-commercial productions, no credit required, and not to be redistributed as a sample pack.
+- `data/drum_samples.sf2`: the 116 samples of a real Roland TR-808 by Michael Fischer (Technopolis, 1994; https://github.com/tidalcycles/sounds-tr808-fischer; CC0 1.0),
+  the first group of the Sniffs' Instrument menu (this page's areas use the MIDI channels the Drums menus' samples would need, so its Drums menus offer the standard kit only); after them the 94 one-shot 808s of the Free 808 Producer Kit by TizWildin Entertainment (https://github.com/GareBear99/Free-808-Producer-Kit), which its README says are free to use in commercial and non-commercial productions, no credit required, and not to be redistributed as a sample pack.
 - `vendor/`: the player, copied unchanged from npm: spessasynth_lib and spessasynth_core
   (Apache-2.0), stb-vorbis (Apache-2.0), fflate (MIT). The Save menu writes video with mediabunny (MPL-2.0), unchanged too.
   Versions and checksums: `vendor/SOURCES.txt`.
